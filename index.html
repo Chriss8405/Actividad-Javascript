@@ -71,10 +71,10 @@ switch(tipo){
 do{
     piezas = prompt("Ingrese la cantidad de piezas producidas en el día " + (i+1) + ":");
 
-    // Validación sin isNaN()
+   
     if(piezas !== "" && piezas !== null){
-        piezas = Number(piezas); // Convertir el texto a número
-        if(piezas >= 0 && piezas.toString() !== "NaN"){
+        piezas = Number(piezas); 
+        if(piezas >= 0 && piezas !== "NaN"){
             dias[i] = piezas;
             total_piezas = total_piezas + piezas;
             i++;
@@ -107,9 +107,9 @@ document.write("<div class='cuadro'>");
 document.write("<h2>Resultados Finales</h2>");
 document.write("<p><b>Nombre del operario:</b> " + nombre + "</p>");
 document.write("<p><b>Tipo de producto:</b> " + tipo + "</p>");
-document.write("<p><b>Costo unitario:</b> $" + costo.toLocaleString() + "</p>");
+document.write("<p><b>Costo unitario:</b> $" + costo + "</p>");
 document.write("<p><b>Total de piezas producidas:</b> " + total_piezas + "</p>");
-document.write("<p><b>Costo total de producción:</b> $" + costo_total.toLocaleString() + "</p>");
+document.write("<p><b>Costo total de producción:</b> $" + costo_total + "</p>");
 document.write("<p><b>Rendimiento:</b> <span class='" + clase + "'>" + rendimiento + "</span></p>");
 document.write("<hr>");
 document.write("<h3>Producción diaria</h3>");
@@ -120,3 +120,4 @@ document.write("</div>");
 </script>
 </body>
 </html>
+
